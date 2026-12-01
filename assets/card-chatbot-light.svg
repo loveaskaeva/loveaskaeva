@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="172" viewBox="0 0 422 172" role="img" aria-label="fastapi-workshop-chatbot repository card">
+  <rect x="0.5" y="0.5" width="421" height="171" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- Accent top hairline -->
+  <line x1="22" y1="1" x2="110" y2="1" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Header badge & right meta -->
+  <g transform="translate(22, 20)">
+    <rect width="103" height="22" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="51.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#0369A1">REAL-TIME API</text>
+  </g>
+  <text x="400" y="35" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B">Python  ↗</text>
+
+  <!-- Title & description -->
+  <text x="22" y="68" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A">fastapi-workshop-chatbot</text>
+  <text x="22" y="92" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Async support chatbot backend with JWT auth,</text>
+  <text x="22" y="111" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#475569">WebSocket chat, aiosqlite &amp; OpenAPI docs.</text>
+
+  <!-- Tech chips -->
+  <g transform="translate(22, 128)"><rect width="65" height="23" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="32.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="500" fill="#475569">FastAPI</text></g>
+  <g transform="translate(94, 128)"><rect width="79" height="23" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="39.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="500" fill="#475569">WebSocket</text></g>
+  <g transform="translate(180, 128)"><rect width="39" height="23" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="19.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="500" fill="#475569">JWT</text></g>
+  <g transform="translate(226, 128)"><rect width="79" height="23" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="39.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="500" fill="#475569">aiosqlite</text></g>
+</svg>

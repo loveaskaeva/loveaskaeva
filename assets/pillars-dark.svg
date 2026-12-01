@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="148" viewBox="0 0 860 148" role="img" aria-label="Core Engineering Focus Areas">
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="275" height="147" rx="14" fill="#111622" stroke="#222D40" stroke-width="1"/>
+    <text x="20" y="30" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#38BDF8">01 // BACKEND</text>
+    <g transform="translate(234, 14)"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5M13 5l-2 14" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="20" y="64" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F1F5F9">APIs &amp; Data Layer</text>
+    <text x="20" y="94" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">FastAPI, SQLAlchemy 2.0 &amp; Alembic</text>
+    <text x="20" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">WebSockets, JWT, Pydantic v2, pytest</text>
+  </g>
+  <g transform="translate(292, 0)">
+    <rect x="0.5" y="0.5" width="275" height="147" rx="14" fill="#111622" stroke="#222D40" stroke-width="1"/>
+    <text x="20" y="30" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#38BDF8">02 // WEB &amp; 3D</text>
+    <g transform="translate(234, 14)"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linejoin="round"/></g>
+    <text x="20" y="64" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F1F5F9">Interactive &amp; Editorial UI</text>
+    <text x="20" y="94" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Three.js 3D physics &amp; flight sims</text>
+    <text x="20" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">TypeScript, HTML5/CSS3, GitHub Pages</text>
+  </g>
+  <g transform="translate(584, 0)">
+    <rect x="0.5" y="0.5" width="275" height="147" rx="14" fill="#111622" stroke="#222D40" stroke-width="1"/>
+    <text x="20" y="30" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#38BDF8">03 // MOBILE &amp; AI</text>
+    <g transform="translate(234, 14)"><path d="M12 3v3m0 12v3M4.9 6.9l2.1 2.1m10 6l2.1 2.1M3 12h3m12 0h3M6.9 17.1l2.1-2.1m6-10l2.1-2.1" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/></g>
+    <text x="20" y="64" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F1F5F9">Android &amp; Dev Workflows</text>
+    <text x="20" y="94" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Kotlin, Jetpack Compose &amp; Room DB</text>
+    <text x="20" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Claude Code skills &amp; UI systems</text>
+  </g>
+</svg>
